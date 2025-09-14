@@ -1,0 +1,29 @@
+ class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">AgriQNet | Quantum-Driven Farming</h3>
+                        <p class="project-description">
+                            Revolutionary farming advisory system combining Quantum Machine Learning 
+                            with IoT sensors and explainable AI for precision agriculture.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Quantum ML</span>
+                            <span class="tech-tag">IoT</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Flask</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="#"
